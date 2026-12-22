@@ -1,4 +1,6 @@
 # 2025_adcs_financial_analysis
-Financial Analysis for the Aboriginal Dental Care Study
+Financial Analysis for the Aboriginal Dental Care Study (aka Aboriginal Oral Microbiome Project).
 
-R markdown code has been deposited with metadata removed for confidentiality.
+The associated manuscript for this analysis is located [here](10.1111/cdoe.70048).
+
+R markdown code has been deposited with study participant metadata removed for confidentiality.
